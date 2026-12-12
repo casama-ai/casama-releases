@@ -12,6 +12,18 @@
           "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/Casama-0.1.0-macos.dmg"
         }
       ]
+    },
+    "windows": {
+      "build": 163,
+      "version": "0.1.0",
+      "published_at": "2026-12-12T02:51:56Z",
+      "page": "https://github.com/casama-ai/casama-releases/releases/tag/v0.1.0",
+      "assets": [
+        {
+          "name": "casama-0.1.0-windows-x64.zip",
+          "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/casama-0.1.0-windows-x64.zip"
+        }
+      ]
     }
   }
 }
