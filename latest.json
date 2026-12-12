@@ -24,6 +24,30 @@
           "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/casama-0.1.0-windows-x64.zip"
         }
       ]
+    },
+    "linux": {
+      "build": 163,
+      "version": "0.1.0",
+      "published_at": "2026-12-12T03:35:11Z",
+      "page": "https://github.com/casama-ai/casama-releases/releases/tag/v0.1.0",
+      "assets": [
+        {
+          "name": "casama-0.1.0-linux-x64.tar.gz",
+          "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/casama-0.1.0-linux-x64.tar.gz"
+        },
+        {
+          "name": "casama-0.1.0-linux-arm64.tar.gz",
+          "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/casama-0.1.0-linux-arm64.tar.gz"
+        },
+        {
+          "name": "Casama-0.1.0-x64.AppImage",
+          "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/Casama-0.1.0-x64.AppImage"
+        },
+        {
+          "name": "Casama-0.1.0-arm64.AppImage",
+          "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/Casama-0.1.0-arm64.AppImage"
+        }
+      ]
     }
   }
 }
