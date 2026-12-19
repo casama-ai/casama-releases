@@ -48,6 +48,26 @@
           "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/Casama-0.1.0-arm64.AppImage"
         }
       ]
+    },
+    "android": {
+      "build": 167,
+      "version": "0.1.0",
+      "published_at": "2026-12-19T05:25:10Z",
+      "page": "https://github.com/casama-ai/casama-releases/releases/tag/v0.1.0",
+      "assets": [
+        {
+          "name": "casama-0.1.0-android-arm64-v8a.apk",
+          "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/casama-0.1.0-android-arm64-v8a.apk"
+        },
+        {
+          "name": "casama-0.1.0-android-armeabi-v7a.apk",
+          "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/casama-0.1.0-android-armeabi-v7a.apk"
+        },
+        {
+          "name": "casama-0.1.0-android-x86_64.apk",
+          "url": "https://github.com/casama-ai/casama-releases/releases/download/v0.1.0/casama-0.1.0-android-x86_64.apk"
+        }
+      ]
     }
   }
 }
